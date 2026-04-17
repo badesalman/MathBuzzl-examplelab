@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    color: #222;
+    font-family: "Lucida Sans", Verdana, sans-serif;
+}
+
+.site-header {
+    background-color: #e6e6e6;
+    border-bottom: 1px solid #cfcfcf;
+    padding: 12px 18px;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.page-container {
+    width: 96%;
+    margin: 20px auto;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.content-column {
+    flex: 3;
+}
+
+.leads-column {
+    flex: 1.35;
+}
+
+.main-article,
+.lead-article {
+    background-color: #ffffff;
+    box-sizing: border-box;
+    padding: 22px;
+}
+
+.main-article {
+    position: relative;
+    min-height: 900px;
+}
+
+.lead-article {
+    margin-bottom: 24px;
+}
+
+.main-article h2,
+.lead-article h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.main-article h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 28px;
+}
+
+.lead-article h3 {
+    font-size: 22px;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.main-article p,
+.main-article li,
+.lead-article p {
+    text-align: justify;
+    line-height: 1.42;
+    font-size: 16px;
+}
+
+.main-article ol {
+    margin: 0;
+    padding-left: 26px;
+}
+
+.main-article li {
+    margin-bottom: 18px;
+}
+
+.warning-box {
+    position: absolute;
+    top: 360px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    background-color: rgba(255, 0, 0, 0.8);
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 16px 24px;
+    font-weight: bold;
+    text-align: center;
+    width: 430px;
+    max-width: calc(100% - 60px);
+    box-sizing: border-box;
+}
+
+.blur-1 {
+    filter: blur(0.3px);
+}
+
+.blur-2 {
+    filter: blur(0.6px);
+}
+
+.blur-3 {
+    filter: blur(1px);
+}
+
+.blur-4 {
+    filter: blur(1.6px);
+}
+
+.blur-5 {
+    filter: blur(2.3px);
+}
+
+.blur-6 {
+    filter: blur(3.1px);
+}
+
+.blur-7 {
+    filter: blur(4.2px);
+}
+
+.lead-image {
+    width: 180px;
+    float: left;
+    margin: 2px 14px 8px 0;
+}
+
+.read-more {
+    margin-top: 14px;
+}
+
+.read-more a {
+    color: purple;
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .page-container {
+        flex-direction: column;
+    }
+
+    .warning-box {
+        position: static;
+        transform: none;
+        margin: 0 auto 20px auto;
+    }
+
+    .lead-image {
+        width: 160px;
+    }
+}
